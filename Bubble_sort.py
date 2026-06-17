@@ -9,5 +9,6 @@ def bubble_sort(arr):
     return arr
 
 
-test_list = [64, 34, 25, 12, 22, 11, 90]
-print(bubble_sort(test_list))
+if __name__ == "__main__":
+    test_list = [64, 34, 25, 12, 22, 11, 90]
+    print(bubble_sort(test_list))
